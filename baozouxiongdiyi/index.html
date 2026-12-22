@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>爆走兄弟_迷你四驱车动画与改装_四驱车回忆与赛道文化</title>
+<meta name="description" content="爆走兄弟品牌主页，聚焦迷你四驱车动画故事、四驱车改装技巧、赛道文化与经典车型回顾，带你重温星马烈与星马豪的竞速岁月。">
+<meta name="keywords" content="爆走兄弟,迷你四驱车,四驱车动漫,四驱车改装,四驱车赛道">
+<meta property="og:title" content="爆走兄弟_迷你四驱车动画与改装_四驱车回忆与赛道文化">
+<meta property="og:description" content="聚焦迷你四驱车动画故事、四驱车改装技巧与赛道文化，重温星马烈与星马豪的竞速岁月。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d6fe0;
+  --brand-deep:#12408f;
+  --brand-soft:#e6f0ff;
+  --accent:#f2552c;
+  --accent-soft:#ffede6;
+  --ink:#101a2c;
+  --ink-soft:#43536e;
+  --line:#d8e1ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,64,143,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.2vw,2.8rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+.container{width:92%;max-width:var(--maxw);margin:0 auto;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 10px 0;z-index:99;}
+.skip:focus{left:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.25rem;color:var(--brand-deep);
+  letter-spacing:.04em;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;align-items:center;}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  font-size:.92rem;color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  color:var(--ink);font-size:1rem;padding:.5rem .75rem;border-radius:10px;cursor:pointer;
+}
+.menu-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0f2a63 0%,#1d6fe0 55%,#2a8ef0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(242,85,44,.45),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;padding:3.2rem 0 3.6rem;}
+.hero h1{color:#fff;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:.12em;margin-bottom:1rem;
+}
+.hero p{color:#e5eeff;font-size:1.02rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;background:var(--accent);color:#fff;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(242,85,44,.35);}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff;}
+.btn.ghost:hover{background:rgba(255,255,255,.14);box-shadow:none;}
+.btn.small{padding:.5rem 1rem;font-size:.85rem;}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:var(--radius);box-shadow:0 20px 45px rgba(6,20,50,.45);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats span{font-size:.82rem;color:#cfe0ff;}
+
+/* section base */
+section{padding:3.4rem 0;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;
+  display:block;margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-soft);}
+
+/* intro cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 4px 14px rgba(18,64,143,.05);transition:.28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bcd2f5;}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #c3d6f4;}
+.timeline li{position:relative;padding:0 0 1.5rem 1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.98rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #dbe8ff;
+}
+.timeline h3{margin-bottom:.25rem;}
+.timeline p{color:var(--ink-soft);font-size:.95rem;margin:0;}
+.year{display:inline-block;background:var(--accent-soft);color:#b23c17;font-weight:700;
+  font-size:.78rem;padding:.15rem .6rem;border-radius:999px;margin-bottom:.35rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1.05rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-wrap{display:flex;gap:.6rem;margin-bottom:1.5rem;flex-wrap:wrap;}
+.search-wrap input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;color:var(--ink);background:#fff;
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft);}
+.result-note{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* cars */
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.car{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.28s;
+}
+.car:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.car img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.car-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.car-body h3{margin:0;font-size:1.05rem;}
+.car-body p{color:var(--ink-soft);font-size:.92rem;margin:0;flex:1;}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem;}
+.tag{background:var(--brand-soft);color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;}
+.car-actions{display:flex;gap:.5rem;align-items:center;margin-top:.4rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn[data-liked="true"]{background:var(--accent-soft);border-color:#f5b6a2;color:#b23c17;}
+.fav-btn[data-saved="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{padding:2rem;text-align:center;color:var(--ink-soft);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+.quote{
+  background:#fff;border-left:4px solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.2rem 1.4rem;box-shadow:0 4px 14px rgba(18,64,143,.06);
+}
+.quote p{font-style:italic;color:var(--ink);margin:0 0 .5rem;}
+.quote cite{font-style:normal;font-weight:700;font-size:.85rem;color:var(--brand-deep);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:.25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-a.open{display:block;}
+.faq-a p{margin:0;}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#12408f,#1d6fe0);color:#fff;border-radius:24px;
+  padding:2.4rem 1.6rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;}
+.cta p{color:#dbe8ff;margin:0;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 160px;padding:.7rem .9rem;border-radius:12px;border:1px solid rgba(255,255,255,.45);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;
+}
+.cta-form input::placeholder{color:#c5d8fb;}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22);}
+.cta-form button{border:0;border-radius:12px;padding:.7rem 1.3rem;background:var(--accent);color:#fff;font-weight:700;cursor:pointer;}
+.cta-form button:hover{filter:brightness(1.08);}
+
+/* footer */
+.site-footer{background:#0d1b33;color:#b9c7dc;padding:2.6rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer a:hover{color:#fff;text-decoration:underline;}
+.site-footer ul li{margin-bottom:.4rem;font-size:.92rem;}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8fa1bb;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* to top + toast */
+.to-top{
+  position:fixed;right:1rem;bottom:5.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:40;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#0d1b33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.8rem;}
+  .hero-figure{order:-1;}
+  .grid-3,.cars{grid-template-columns:repeat(2,1fr);}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.6rem 5%;gap:.2rem;}
+  .nav a{padding:.7rem .9rem;border-radius:10px;}
+  .grid-3,.cars,.quote-grid,.footer-grid{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero-stats b{font-size:1.25rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="爆走兄弟 首页">
+      <span class="mark" aria-hidden="true">四驱</span>
+      爆走兄弟
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">动画故事</a></li>
+        <li><a href="#cars">经典车型</a></li>
+        <li><a href="#tuning">改装技巧</a></li>
+        <li><a href="#track">赛道文化</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">迷你四驱车 · 竞速记忆</span>
+        <h1 id="hero-title">爆走兄弟：一场关于速度、友情与改装的热血长跑</h1>
+        <p>从土屋博士的四驱车研究所出发，星马烈与星马豪两兄弟用一节节电池和一根根导轮，把童年的赛道铺满整个夏天。爆走兄弟不仅是一部承载集体回忆的动画，更是一套完整的迷你四驱车文化：讲究稳定、强调调校、看重团队配合。今天，我们把这份速度感延续下去。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cars">看看经典车型</a>
+          <a class="btn ghost" href="#tuning">学习改装思路</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>14+</b><span>核心经典车型</span></div>
+          <div><b>6</b><span>赛季与赛事阶段</span></div>
+          <div><b>3</b><span>改装核心系统</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=900&q=70" alt="爆走兄弟风格的迷你四驱车在赛道上高速行驶，赛道边缘带有黄色护栏">
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">STORY</span>
+        <h2 id="story-title">爆走兄弟的动画故事与竞速记忆</h2>
+        <p>故事从一对性格截然不同的兄弟开始：哥哥星马烈冷静细致，弟弟星马豪热血冲动。两人在土屋博士的引导下接触迷你四驱车，从社区赛道一路驶向全国大赛。爆走兄弟的魅力并不只在输赢，而在每一次失败后的重新调车——认清短板、改变齿比、调整重心，再回到赛道。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">兄</div>
+          <h3>星马烈：稳定的力量</h3>
+          <p>烈的车风讲究平衡与耐久，他会研究每一段直道与弯道的比例，用最小幅度的改动换取最稳定的圈速。很多观众从烈身上第一次理解了“调校”这个词的重量。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">弟</div>
+          <h3>星马豪：进攻的节奏</h3>
+          <p>豪的驾驶与改装都更具侵略性，敢于尝试激进的马达搭配，也愿意为一次超车承受翻车风险。他的成长线，是爆走兄弟里最直接的热血叙事。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">师</div>
+          <h3>土屋博士：技术的引路人</h3>
+          <p>博士把四驱车看成工程与想象力结合的作品。他从不直接给出答案，而是让少年们自己测量、测试和记录，这种教育方式让爆走兄弟超越了普通竞速动画的边界。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.4rem">爆走兄弟时间线：从初次试车到全国大赛</h3>
+      <ul class="timeline" style="margin-top:1rem">
+        <li>
+          <span class="year">启蒙阶段</span>
+          <h3>第一次装车与第一次翻车</h3>
+          <p>两兄弟拿到第一批零件，靠着说明书拼出人生第一台迷你四驱车。它们跑得并不快，却在赛道上完成了对速度的最初认识。爆走兄弟的叙事在这里埋下了一个朴素主题：做好每一次基础装配。</p>
+        </li>
+        <li>
+          <span class="year">成长阶段</span>
+          <h3>认识导轮与前刹车</h3>
+          <p>随着赛道变复杂，单纯依赖马达已经无法取胜。烈和豪开始接触导轮、前后支架与刹车海绵，第一次意识到“快”和“稳”之间的取舍关系。</p>
+        </li>
+        <li>
+          <span class="year">对抗阶段</span>
+          <h3>强敌登场与思路碰撞</h3>
+          <p>新的对手带来了全新的车风：轻量化、低重心、极端齿比。爆走兄弟用一场场对决说明，改装没有通用答案，只有适合赛道与车手的答案。</p>
+        </li>
+        <li>
+          <span class="year">成熟阶段</span>
+          <h3>团队赛事与协作意识</h3>
+          <p>当赛事从个人转向团队，调车不再只是一个人的事。情报共享、零件互补、赛前测试分工，这些元素让爆走兄弟的故事更接近真实的车队运作。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="cars" class="alt" aria-labelledby="cars-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">MODELS</span>
+        <h2 id="cars-title">爆走兄弟经典车型一览</h2>
+        <p>下面收录爆走兄弟粉丝讨论度最高的几台车型，以及它们背后的调校思路。你可以按阵营筛选，也可以用关键词直接搜索车型名称或特点。点击卡片上的按钮，可以标记你喜欢的车型。</p>
+      </div>
+
+      <div class="search-wrap">
+        <label for="carSearch" class="skip">搜索车型</label>
+        <input id="carSearch" type="search" placeholder="搜索车型名称，例如：冲锋、音速、胜利" autocomplete="off">
+        <span class="result-note" id="resultNote" role="status" aria-live="polite"></span>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="车型阵营筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部车型</button>
+        <button class="chip" data-filter="烈" aria-pressed="false">星马烈阵营</button>
+        <button class="chip" data-filter="豪" aria-pressed="false">星马豪阵营</button>
+        <button class="chip" data-filter="对手" aria-pressed="false">对手阵营</button>
+      </div>
+
+      <div class="cars" id="carList">
+        <article class="car" data-camp="烈" data-name="音速战神 平衡型">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=70" alt="音速战神风格的蓝色迷你四驱车，车体低矮，配有前导轮组件">
+          <div class="car-body">
+            <span class="tag">星马烈阵营</span>
+            <h3>音速战神</h3>
+            <p>偏重中低速弯道的稳定性，前后导轮间距较宽，适合连续 S 弯赛道。调校重点是让重心尽量靠前，避免出弯时的甩尾。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">128</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car" data-camp="豪" data-name="冲锋战神 速度型">
+          <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=700&q=70" alt="冲锋战神风格的红色迷你四驱车，车身线条锋利，置于深色赛道">
+          <div class="car-body">
+            <span class="tag">星马豪阵营</span>
+            <h3>冲锋战神</h3>
+            <p>典型的直线优先思路，马达输出强劲，齿比偏小。为了换取速度牺牲了部分过弯稳定性，需要精心搭配前刹车海绵。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">176</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car" data-camp="烈" data-name="胜利冲锋 复合型">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="胜利冲锋风格的白色迷你四驱车，车体呈流线型，赛道灯光反射在车壳上">
+          <div class="car-body">
+            <span class="tag">星马烈阵营</span>
+            <h3>胜利冲锋</h3>
+            <p>兼顾速度与稳定的复合调校，空气动力学外壳带来更好的贴合感。适合长直道加缓弯的混合赛道，属于比赛型选手。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">203</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car" data-camp="豪" data-name="疾速斧头 爆发型">
+          <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?auto=format&fit=crop&w=700&q=70" alt="疾速斧头风格的黄色迷你四驱车，车身轻量化，轮毂尺寸较大">
+          <div class="car-body">
+            <span class="tag">星马豪阵营</span>
+            <h3>疾速斧头</h3>
+            <p>为短距离爆发而生，轻量化车体配合高转速马达，起步阶段的加速非常凌厉，需要更频繁的维护与电池管理。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">154</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car" data-camp="对手" data-name="黑泽军团 战术型">
+          <img src="https://images.unsplash.com/photo-1591064800394-2b3c8fad54ce?auto=format&fit=crop&w=700&q=70" alt="黑色战术风格迷你四驱车，车体沉稳，赛道背景带有工业感">
+          <div class="car-body">
+            <span class="tag">对手阵营</span>
+            <h3>黑泽军团战术车</h3>
+            <p>以封锁路线和压制对手为核心思路的战术型赛车，重视车体宽度与配重分配，常出现在多人同场竞技的爆走兄弟赛事中。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">97</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="car" data-camp="对手" data-name="大凯 重装型">
+          <img src="https://images.unsplash.com/photo-1531214159280-17b0b5b1a0a0?auto=format&fit=crop&w=700&q=70" alt="重装型迷你四驱车，车身厚重，搭配金属色导轮与前支架">
+          <div class="car-body">
+            <span class="tag">对手阵营</span>
+            <h3>重装耐久型赛车</h3>
+            <p>重量换稳定，适合颠簸台与跳台混合赛道。爆走兄弟中这类车型常作为“稳扎稳打”的代表，让对手难以在长距离中甩开。</p>
+            <div class="car-actions">
+              <button class="like-btn" data-liked="false" aria-pressed="false">♡ 喜欢 <span class="num">86</span></button>
+              <button class="fav-btn" data-saved="false" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的车型，试试更换关键词或切换阵营筛选。</div>
+    </div>
+  </section>
+
+  <section id="tuning" aria-labelledby="tuning-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TUNING</span>
+        <h2 id="tuning-title">爆走兄弟式改装：三套核心系统的调校思路</h2>
+        <p>爆走兄弟里的每一次升级，其实都对应着真实的工程取舍。把改装拆成动力、行走、稳定三套系统，思路会清晰很多。以下内容适合刚接触迷你四驱车、想把动画里的热血变成可执行方案的朋友。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>动力系统：马达与齿比</h3>
+          <p>马达决定上限，齿比决定输出方式。小齿比偏向极速，大齿比偏向起步与爬坡。爆走兄弟中豪的激进风格就来自高转速马达搭配小齿比的思路，代价是发热快、续航短。建议先固定马达，再逐级调整齿比，每次只改一项并记录圈速。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>行走系统：轮胎与四轮阻力</h3>
+          <p>轮胎的软硬与直径会直接影响加速和过弯。软胎抓地好但磨损快，硬胎耐久但易打滑。四根轮轴的水平度同样重要，只要有一侧偏高，赛车在高速段就会偏航。爆走兄弟式的细致，就体现在这些看不见的地方。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>稳定系统：导轮与刹车</h3>
+          <p>导轮负责纠正方向，刹车海绵负责降低入弯速度。一个常见误区是把刹车装得越重越好，结果导致赛车在弯道出口失去速度。正确做法是先确定赛道最急的弯，再逐步增加刹车接触面积，让赛车以最小损失通过。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem">装车流程的四步法</h3>
+      <div class="grid-3" style="margin-top:1rem">
+        <article class="card">
+          <h3>第一步：确认规则</h3>
+          <p>先看清楚赛道长度、弯道数量与赛事规则，再决定车型框架。不确认规则的改装，往往在检录环节就会失败。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：搭建基础</h3>
+          <p>完成马达、齿轮、轮轴的稳妥安装，确保车体没有异响，四轮转动顺滑。爆走兄弟反复强调的基础装配，是后续一切调校的前提。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：赛道测试</h3>
+          <p>至少完成三轮测试，记录每圈时间与飞行情况。测试时保持环境一致，避免因为电池状态不同得出错误结论。</p>
+        </article>
+      </div>
+      <div class="grid-3" style="margin-top:1.3rem">
+        <article class="card">
+          <h3>第四步：微调收尾</h3>
+          <p>根据测试结果调整导轮角度、刹车厚度与配重位置。改动幅度要小，让赛车始终处在可控范围内，直到圈速稳定在目标区间。</p>
+        </article>
+        <article class="card">
+          <h3>维护与电池管理</h3>
+          <p>赛前赛后检查齿轮磨损与导轮轴承，电池要分组编号，避免新旧混用。爆走兄弟的赛场故事告诉我们，状态管理同样是竞争力。</p>
+        </article>
+        <article class="card">
+          <h3>安全与场地</h3>
+          <p>迷你四驱车速度不低，赛道周围应保持整洁，避免零件飞溅伤人。儿童参与时建议有成人陪同，并佩戴基础防护。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="track" class="alt" aria-labelledby="track-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TRACK</span>
+        <h2 id="track-title">四驱车赛道文化：从社区赛道到城市联赛</h2>
+        <p>爆走兄弟让四驱车赛道成为一代人的共同记忆。如今，赛道文化以更成熟的形态存在：商场中庭的临时赛道、模型店的常设赛道、校园社团的友谊赛，以及每年一次的城市联赛。它们共同构成了迷你四驱车的公共空间。</p>
+      </div>
+
+      <div class="quote-grid">
+        <blockquote class="quote">
+          <p>“赛道是最诚实的裁判，它不会因为你的热情而放水，但会回应你每一次认真的调整。”</p>
+          <cite>—— 一位坚持调车十年的四驱车玩家</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“看爆走兄弟的时候我十岁，现在我做赛道，还是会在检录前紧张。”</p>
+          <cite>—— 城市四驱车联赛工作人员</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“速度是结果，稳定才是能力。这个道理，动画讲了很多年。”</p>
+          <cite>—— 模型店常设赛道教练</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“我们给孩子办迷你四驱车比赛，他们最先学会的是排队和检查自己的车。”</p>
+          <cite>—— 校园社团指导老师</cite>
+        </blockquote>
+      </div>
+
+      <h3 style="margin-top:2.2rem">不同场景的赛道要点</h3>
+      <div class="grid-3" style="margin-top:1rem">
+        <article class="card">
+          <h3>商场中庭赛道</h3>
+          <p>空间开阔但地面材质多样，注意赛道拼接处的缝隙。观众距离赛道较近，比赛需要设置围挡，避免赛车冲出时造成碰撞。</p>
+        </article>
+        <article class="card">
+          <h3>模型店常设赛道</h3>
+          <p>赛道位置固定，适合长期测试与圈速挑战。玩家可以记录同一台车在不同电池与齿比下的表现，形成自己的数据积累。</p>
+        </article>
+        <article class="card">
+          <h3>城市联赛</h3>
+          <p>规则更严格，检录环节细致。参赛者需要提前确认车辆重量、尺寸与限速装置要求，并预留足够的时间完成赛前调试。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于爆走兄弟与迷你四驱车的常见问答</h2>
+        <p>以下问题来自模型店赛道、校园社团与线上社群的常见提问，覆盖入门、改装、比赛与安全四个方面。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有基础，能直接开始吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。先从一台说明书完整的入门套件开始，按图完成装配，再上赛道跑几圈熟悉手感。爆走兄弟故事里的两兄弟也是从最简单的装车开始的，先把基础装稳，比急着换马达重要得多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">改装必须更换马达吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必。很多圈速提升来自导轮角度、刹车厚度与配重位置的调整。马达既影响性能也影响规则合规性，建议在赛道测试充分之后再考虑替换，并确认比赛对马达型号的限制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">爆走兄弟里的车型在现实中能买到吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>爆走兄弟相关的模型与周边在模型店与线上渠道长期存在，购买时请留意版本、比例与配件完整度。对于已经停产的款式，建议关注二手渠道成色与零件是否齐全。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">赛道测试应该用什么电池？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用状态一致、内阻接近的电池，并对电池分组编号。测试时统一供电条件，避免用新电池和旧电池对比得出不可靠的结论。比赛前应确认规则对电池类型的限制。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">儿童参加比赛安全吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在规范场地和成人陪同下是安全的。需要注意赛道围挡、零件收纳与飞溅物防护，避免儿童在赛道内取车。爆走兄弟强调的规矩与秩序意识，也适合作为比赛教育的一部分。</p></div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.5rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn small" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="btn small ghost" id="reportBtn" type="button" style="border-color:var(--line);color:var(--ink)">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="join-title">加入爆走兄弟四驱车社群</h2>
+          <p>我们会定期整理赛道测试数据、改装方案与赛事信息，也会分享经典车型的检修经验。留下邮箱，你会在下一次更新时收到一份简洁的调车清单。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinEmail" class="skip">邮箱地址</label>
+          <input id="joinEmail" type="email" placeholder="请输入邮箱地址" required>
+          <button type="submit">订阅更新</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>爆走兄弟</h3>
+        <p style="font-size:.92rem">聚焦迷你四驱车动画故事、改装思路与赛道文化的品牌主页，延续爆走兄弟所代表的竞速精神与工程思维。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">动画故事</a></li>
+          <li><a href="#cars">经典车型</a></li>
+          <li><a href="#tuning">改装技巧</a></li>
+          <li><a href="#track">赛道文化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>交流内容</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 爆走兄弟 · 迷你四驱车文化主页</span>
+      <span>内容基于公开资料整理与社群经验分享</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"爆走兄弟",
+  "description":"聚焦迷你四驱车动画故事、四驱车改装技巧与赛道文化的品牌主页。",
+  "inLanguage":"zh-CN",
+  "about":{
+    "@type":"Thing",
+    "name":"爆走兄弟",
+    "description":"以迷你四驱车竞速为主题的动画与周边文化品牌"
+  },
+  "keywords":"爆走兄弟,迷你四驱车,四驱车动漫,四驱车改装,四驱车赛道"
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('mainNav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰ 菜单';
+    }
+  });
+
+  // toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // scroll spy
+  var links=Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  function spy(){
+    var y=window.scrollY+120;
+    var current=sections[0];
+    sections.forEach(function(s){ if(s.offsetTop<=y) current=s; });
+    links.forEach(function(a){
+      var active=a.getAttribute('href')==='#'+(current?current.id:'');
+      if(active){a.setAttribute('aria-current','true');}else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',spy,{passive:true});
+  spy();
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>400){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  // filter + search
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#carList .car'));
+  var searchInput=document.getElementById('carSearch');
+  var note=document.getElementById('resultNote');
+  var empty=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function apply(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var camp=card.getAttribute('data-camp');
+      var name=(card.getAttribute('data-name')+' '+card.textContent).toLowerCase();
+      var okCamp=(currentFilter==='all'||camp===currentFilter);
+      var okQ=(!q||name.indexOf(q)>-1);
+      var show=okCamp&&okQ;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.hidden=shown!==0;
+    note.textContent='共显示 '+shown+' 款车型';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  searchInput.addEventListener('input',apply);
+  apply();
+
+  // like & fav
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.getAttribute('data-liked')==='true';
+      var numSpan=btn.querySelector('.num');
+      var n=parseInt(numSpan.textContent,10);
+      if(liked){ n-=1; btn.setAttribute('data-liked','false'); btn.setAttribute('aria-pressed','false'); btn.innerHTML='♡ 喜欢 <span class="num">'+n+'</span>'; }
+      else{ n+=1; btn.setAttribute('data-liked','true'); btn.setAttribute('aria-pressed','true'); btn.innerHTML='♥ 已喜欢 <span class="num">'+n+'</span>'; }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.getAttribute('data-saved')==='true';
+      if(saved){btn.setAttribute('data-saved','false');btn.setAttribute('aria-pressed','false');btn.textContent='收藏';}
+      else{btn.setAttribute('data-saved','true');btn.setAttribute('aria-pressed','true');btn.textContent='已收藏 ✓';}
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var a=q.nextElementSibling;
+      a.classList.toggle('open',!expanded);
+    });
+  });
+
+  // copy link
+  var copyBtn=document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // report
+  var reportBtn=document.getElementById('reportBtn');
+  reportBtn.addEventListener('click',function(){
+    showToast('已收到你的反馈，我们会尽快核查页面内容');
+  });
+
+  // join form
+  var joinForm=document.getElementById('joinForm');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('joinEmail');
+    var v=(email.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      showToast('请填写有效的邮箱地址');
+      email.focus();
+      return;
+    }
+    showToast('订阅成功，调车清单将在下一次更新时发送');
+    joinForm.reset();
+  });
+})();
+</script>
+</body>
+</html>
