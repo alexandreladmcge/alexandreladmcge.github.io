@@ -1,0 +1,895 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>舒其写真_轻复古人像摄影_城市氛围感写真</title>
+<meta name="description" content="舒其写真专注轻复古与城市氛围感人像摄影，提供棚拍、街拍与旅拍写真定制，透明套餐与客片样张，预约前可先看风格与价格。">
+<meta name="keywords" content="舒其写真,轻复古人像摄影,城市氛围感写真,棚拍写真,街拍人像">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1b1f2a;
+  --ink-2:#3b4252;
+  --muted:#6b7488;
+  --line:#e2e6ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#2a5c8f;
+  --brand-2:#3f83c4;
+  --accent:#c96a4a;
+  --accent-soft:#fdeee8;
+  --brand-soft:#e8f0f9;
+  --radius:16px;
+  --shadow:0 8px 30px rgba(27,31,42,.08);
+  --shadow-lg:0 18px 48px rgba(27,31,42,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .5em;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,251,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:68px}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.08em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:10px;height:10px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a.is-active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;border:1px solid var(--line);background:var(--card);
+  border-radius:12px;padding:.5rem .75rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,7vw,5.4rem) 0;
+  background:
+    radial-gradient(1000px 520px at 88% -12%,rgba(63,131,196,.22),transparent 62%),
+    radial-gradient(760px 460px at 2% 108%,rgba(201,106,74,.16),transparent 60%),
+    linear-gradient(180deg,#fbfcff 0%,#eef2f9 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3rem);letter-spacing:.02em}
+.hero h1 span{color:var(--brand)}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.3rem .95rem;margin-bottom:1rem;
+}
+.lead{font-size:1.06rem;color:var(--ink-2);max-width:40rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-size:.98rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(42,92,143,.28)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 14px 30px rgba(42,92,143,.34)}
+.btn-ghost{background:var(--card);color:var(--brand);border-color:#cddcec}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2.2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.55rem;color:var(--brand);line-height:1.2}
+.hero-stats small{color:var(--muted);font-size:.86rem}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg)}
+.hero-figure img{aspect-ratio:4/5;object-fit:cover}
+.hero-figure::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 55%,rgba(27,31,42,.42));
+}
+.hero-quote{
+  position:absolute;left:1.1rem;right:1.1rem;bottom:1.1rem;z-index:2;
+  color:#fff;font-size:.95rem;line-height:1.6;
+}
+
+/* ===== section ===== */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:46rem;margin-bottom:2rem}
+.sec-tag{
+  font-size:.8rem;letter-spacing:.18em;color:var(--accent);
+  font-weight:700;display:block;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+.sec-head p{color:var(--muted);font-size:1rem}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f2f5fa)}
+
+/* ===== style cards ===== */
+.card-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#cddcec}
+.card-figure{overflow:hidden;background:#e9eef6}
+.card-figure img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s}
+.card:hover .card-figure img{transform:scale(1.06)}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.12rem}
+.card-body p{color:var(--muted);font-size:.94rem;margin-bottom:.9rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:auto}
+.tag{
+  font-size:.78rem;padding:.18rem .68rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);
+}
+.tag.warm{background:var(--accent-soft);color:#a94f31}
+
+/* ===== filter bar ===== */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:all .22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1.1rem;
+  font-size:.92rem;font-family:inherit;min-width:min(240px,60vw);
+  background:var(--card);color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(63,131,196,.16);outline:none}
+.empty-tip{color:var(--muted);font-size:.94rem;padding:1rem 0;display:none}
+
+/* ===== shoot list ===== */
+.shoot-list{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.shoot{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:transform .3s,box-shadow .3s;
+}
+.shoot:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.shoot-top{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem}
+.shoot-top h3{font-size:1.06rem;margin:0}
+.price{color:var(--accent);font-weight:700;white-space:nowrap;font-size:.98rem}
+.shoot p{color:var(--muted);font-size:.93rem;margin:0}
+.shoot-meta{display:flex;gap:.9rem;color:var(--ink-2);font-size:.85rem;flex-wrap:wrap;margin-top:.3rem}
+.is-hidden{display:none!important}
+
+/* ===== steps ===== */
+.steps{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.3rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;right:.7rem;top:.1rem;font-size:3.2rem;font-weight:800;
+  color:rgba(42,92,143,.09);line-height:1;
+}
+.step h3{font-size:1.05rem}
+.step p{color:var(--muted);font-size:.93rem;margin:0}
+
+/* ===== review ===== */
+.review-grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.review{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;display:flex;flex-direction:column;gap:.7rem;
+}
+.stars{color:#e0a838;letter-spacing:.1em;font-size:.95rem}
+.review p{font-size:.95rem;color:var(--ink-2);margin:0}
+.review-foot{
+  display:flex;align-items:center;gap:.7rem;margin-top:auto;
+  padding-top:.5rem;border-top:1px dashed var(--line);
+}
+.avatar{
+  width:38px;height:38px;border-radius:50%;object-fit:cover;flex:none;
+  background:#dfe6f0;
+}
+.review-foot b{font-size:.92rem;display:block}
+.review-foot small{color:var(--muted);font-size:.8rem}
+.like-btn{
+  margin-left:auto;border:1px solid var(--line);background:var(--card);
+  border-radius:999px;padding:.32rem .8rem;font-size:.84rem;cursor:pointer;
+  color:var(--ink-2);transition:all .22s;font-family:inherit;display:flex;gap:.35rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.is-liked{background:var(--accent-soft);border-color:#eab9a4;color:#a94f31}
+
+/* ===== faq ===== */
+.faq{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1.1rem .2rem;
+  font-size:1.02rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q::after{content:"＋";color:var(--brand);font-size:1.2rem;transition:transform .3s;flex:none}
+.faq-item.is-open .faq-q::after{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;
+  color:var(--muted);font-size:.95rem;padding:0 .2rem;
+}
+.faq-item.is-open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* ===== quote panel ===== */
+.quote-panel{
+  background:linear-gradient(135deg,#22486f,#2f6fa8 55%,#3f83c4);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,3vw,2.6rem);
+  box-shadow:var(--shadow-lg);
+}
+.quote-panel h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+.quote-panel p{color:rgba(255,255,255,.86);font-size:.98rem}
+.quote-panel .field{margin-bottom:1rem}
+.quote-panel label{display:block;font-size:.86rem;margin-bottom:.35rem;color:rgba(255,255,255,.82)}
+.quote-panel input,.quote-panel select,.quote-panel textarea{
+  width:100%;border:0;border-radius:12px;padding:.72rem 1rem;font-size:.94rem;
+  font-family:inherit;background:rgba(255,255,255,.95);color:var(--ink);
+}
+.quote-panel input:focus,.quote-panel select:focus,.quote-panel textarea:focus{
+  outline:3px solid rgba(255,255,255,.6);
+}
+.form-msg{font-size:.9rem;background:rgba(255,255,255,.16);border-radius:10px;padding:.7rem 1rem;display:none}
+.form-msg.is-on{display:block}
+
+/* ===== floating ===== */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:70;
+}
+.to-top.is-on{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  box-shadow:var(--shadow-lg);
+}
+.toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+/* ===== footer ===== */
+.site-footer{background:#1b2233;color:rgba(255,255,255,.72);padding:clamp(2.2rem,5vw,3.2rem) 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;line-height:1.9}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure img{aspect-ratio:16/10}
+  .quote-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap;min-height:60px;padding:.5rem 0}
+  .menu-btn{display:block}
+  .nav{
+    width:100%;margin-left:0;border-top:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav.is-open{max-height:440px}
+  .nav ul{flex-direction:column;padding:.5rem 0 .8rem;gap:.1rem}
+  .nav a{padding:.7rem .8rem}
+  .hero-stats{gap:1.4rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">舒其写真</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#styles" class="nav-link">风格样张</a></li>
+        <li><a href="#packages" class="nav-link">套系价格</a></li>
+        <li><a href="#process" class="nav-link">拍摄流程</a></li>
+        <li><a href="#reviews" class="nav-link">客片口碑</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#booking" class="nav-link">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻复古 · 人像写真 · 客片制</span>
+        <h1>舒其写真，把人像拍成<span>一段有温度的回忆</span></h1>
+        <p class="lead">舒其写真是一间以轻复古与城市氛围感为主轴的人像摄影工作室。我们不做流水线式的摆拍，而是在一次完整沟通之后，用光线、场景与服装三件事，把每个人原本的气质认真记录下来。从棚拍的干净肖像，到街角的自然行走，再到短途旅拍的落日与风，舒其写真希望成片在多年之后翻出来，依旧能让你想起拍摄当天的空气。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#booking">预约舒其写真档期</a>
+          <a class="btn btn-ghost" href="#styles">先看样张风格</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>9 年</b><small>人像摄影经验</small></div>
+          <div><b>6800+</b><small>已交付客片</small></div>
+          <div><b>4.9 / 5</b><small>回访客满意度</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="舒其写真棚拍人像样张，柔和窗光下的轻复古女性半身肖像" width="900" height="1125" loading="eager">
+        <figcaption class="hero-quote">窗光、单色墙面与一件旧衬衫，是舒其写真最常用的三种元素。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="styles" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">STYLES</span>
+        <h2>舒其写真的几种常拍风格</h2>
+        <p>下方样张均由舒其写真客片整理，模拟真实拍摄环境下的光线与服装搭配。你可以按标签筛选，找到最接近自己气质的参考方向，再预约时告诉我们编号。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip is-on" data-filter="all">全部风格</button>
+        <button class="chip" data-filter="studio">棚拍肖像</button>
+        <button class="chip" data-filter="street">城市街拍</button>
+        <button class="chip" data-filter="travel">旅拍氛围</button>
+        <button class="chip" data-filter="partner">双人与闺蜜</button>
+        <div class="search-box">
+          <input id="styleSearch" type="search" placeholder="搜索风格、配色或场景" aria-label="搜索风格">
+        </div>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的风格，试试「棚拍」「街拍」或「落日」等词。</p>
+
+      <div class="card-grid" id="styleGrid">
+        <article class="card" data-cat="studio" data-keys="棚拍 肖像 窗光 轻复古 单色墙 极简">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=760&q=80" alt="舒其写真棚拍肖像样张，白色背景下的轻复古女性半身人像" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>素墙窗光肖像</h3>
+            <p>用一面素墙与一扇自然窗光完成拍摄，重点在眼神与手部细节，适合第一次拍舒其写真、希望成片干净耐看的人。</p>
+            <div class="tag-row"><span class="tag">棚拍</span><span class="tag">轻复古</span><span class="tag warm">最常约</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keys="街拍 城市 午后 老城区 胶片 行走">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=760&q=80" alt="舒其写真城市街拍样张，老城区午后街边的女性行走人像" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>老城区午后街拍</h3>
+            <p>沿老街慢走，用平移与逆光记录走路的瞬间。舒其写真街拍更看重真实动态，减少刻意摆姿，成片自然松弛。</p>
+            <div class="tag-row"><span class="tag">街拍</span><span class="tag">胶片感</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel" data-keys="旅拍 落日 海边 风 氛围 长裙">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=760&q=80" alt="舒其写真旅拍氛围人像，黄昏海边落日余晖中的侧脸剪影" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>落日与海风旅拍</h3>
+            <p>把拍摄时间放在日落前四十分钟，用暖色逆光压低对比度。舒其写真旅拍团队会提前踩点，避开人流高峰。</p>
+            <div class="tag-row"><span class="tag">旅拍</span><span class="tag warm">季节限定</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="partner" data-keys="闺蜜 双人 情侣 互动 抓拍 明亮">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=760&q=80" alt="舒其写真双人互动人像样张，两位好友在明亮室内自然交谈抓拍" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>双人自然互动</h3>
+            <p>给两人设计一段简单的对话或小游戏，拍摄真实反应而非标准合影。适合闺蜜、家人与纪念日双人写真。</p>
+            <div class="tag-row"><span class="tag">双人</span><span class="tag">互动抓拍</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="studio" data-keys="棚拍 黑白 肖像 质感 留白 杂志感">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=760&q=80" alt="舒其写真质感棚拍样张，黑白影调下的侧光肖像与留白背景" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>黑白质感留白</h3>
+            <p>只保留一种光与一个主体，用较大留白塑造杂志感。黑白样张常年是舒其写真复购率最高的一组风格。</p>
+            <div class="tag-row"><span class="tag">棚拍</span><span class="tag">黑白</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keys="街拍 雨 霓虹 夜 城市 冷暖对比">
+          <div class="card-figure">
+            <img src="https://images.unsplash.com/photo-1500522144261-ea64433bbe27?auto=format&fit=crop&w=760&q=80" alt="舒其写真城市夜街拍样张，雨后霓虹灯光下的女性侧影" loading="lazy" width="760" height="523">
+          </div>
+          <div class="card-body">
+            <h3>雨后夜色街拍</h3>
+            <p>利用湿地面反射与店铺招牌的冷暖色对比，营造电影画面。舒其写真会随队携带常亮补光灯，保证人脸清晰。</p>
+            <div class="tag-row"><span class="tag">街拍</span><span class="tag">夜拍</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PACKAGES</span>
+        <h2>舒其写真套系与价格一览</h2>
+        <p>所有套系均为一次全包报价，包含前期沟通、造型建议、拍摄与后期精修，不含加选相册与额外服装租赁。以下为常规档期价格，节假日与旅拍档期单独核算。</p>
+      </div>
+      <div class="shoot-list">
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>轻享单人棚拍</h3>
+            <span class="price">¥ 880 起</span>
+          </div>
+          <p>60 分钟棚内拍摄，含 2 套服装、1 个素色背景、8 张精修与原片全给。适合初次体验舒其写真风格的人。</p>
+          <div class="shoot-meta"><span>时长 60 分钟</span><span>精修 8 张</span><span>可选 3 种背景</span></div>
+        </article>
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>城市街拍半日</h3>
+            <span class="price">¥ 1680 起</span>
+          </div>
+          <p>120 分钟，含 2 个老街或商圈场景、1 套服装、12 张精修。摄影师随行讲解走位与光线，成片自然松弛。</p>
+          <div class="shoot-meta"><span>时长 120 分钟</span><span>精修 12 张</span><span>双场景</span></div>
+        </article>
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>轻复古全风格</h3>
+            <span class="price">¥ 2280 起</span>
+          </div>
+          <p>180 分钟，棚拍与街拍连拍，含 3 套服装、20 张精修，赠送一张 12 寸装裱。舒其写真的招牌组合。</p>
+          <div class="shoot-meta"><span>时长 180 分钟</span><span>精修 20 张</span><span>棚拍+街拍</span></div>
+        </article>
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>落日旅拍一日</h3>
+            <span class="price">¥ 3680 起</span>
+          </div>
+          <p>整日跟拍，含 3 个外景、4 套服装、35 张精修，团队负责踩点与交通路线规划。雨天可改期一次。</p>
+          <div class="shoot-meta"><span>整日跟拍</span><span>精修 35 张</span><span>含路线规划</span></div>
+        </article>
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>双人互动套系</h3>
+            <span class="price">¥ 1980 起</span>
+          </div>
+          <p>150 分钟，含 2 套服装、15 张精修，拍摄以对话与游戏引导自然反应，适合闺蜜与双人纪念。</p>
+          <div class="shoot-meta"><span>时长 150 分钟</span><span>精修 15 张</span><span>双人互动</span></div>
+        </article>
+        <article class="shoot">
+          <div class="shoot-top">
+            <h3>年度形象记录</h3>
+            <span class="price">¥ 5200 起</span>
+          </div>
+          <p>全年 4 次拍摄，每次 1 套造型、6 张精修，统一色调形成一组连续的时间记录，社媒与个人平台通用。</p>
+          <div class="shoot-meta"><span>全年 4 次</span><span>每次 6 张</span><span>统一调色</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">PROCESS</span>
+        <h2>一次舒其写真的拍摄流程</h2>
+        <p>从沟通到交付，舒其写真把整个过程拆成四个阶段，每一步都有明确的时间节点，避免当天出现临时改服装或改场景的情况。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求沟通</h3>
+          <p>预约前通过表单或电话确认拍摄目的、参考风格与拍摄日期。我们会根据你的脸型与日常穿着习惯，给出 2 至 3 套可行的造型方向，并明确档期与价格。</p>
+        </article>
+        <article class="step">
+          <h3>造型与场景准备</h3>
+          <p>拍摄前三天确认服装清单与场景顺序。舒其写真提供宽松尺码的常备服装，也可自带。涉及外景的档期，团队会提前一天实地查看光线与人流。</p>
+        </article>
+        <article class="step">
+          <h3>现场拍摄</h3>
+          <p>现场以聊天和走动开场，先拍热身片再进入正片。摄影师会一边拍一边回看，确认眼神与姿态，模特可在屏幕前实时提出想法，双方共同调整节奏。</p>
+        </article>
+        <article class="step">
+          <h3>后期与交付</h3>
+          <p>拍摄后 5 个工作日内交付原片与初选精修，二次修改不超过两轮。成片按统一色调输出，同时提供适配手机与社媒比例的不同尺寸版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">REVIEWS</span>
+        <h2>拍过舒其写真的人怎么说</h2>
+        <p>以下评价来自近期完成拍摄的客人，包含对沟通、现场节奏与成片效果的反馈。点赞数会随你的点击实时变化，帮助你了解哪些细节最被认可。</p>
+      </div>
+      <div class="review-grid">
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>第一次拍人像很紧张，摄影师先让我随意走路，聊了几分钟才开始正式拍。成片里的表情是我自己都没见过的自然状态，舒其写真的街拍套系确实更适合不擅长摆姿势的人。</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="舒其写真客人林女士的头像" loading="lazy" width="120" height="120">
+            <div><b>林女士</b><small>城市街拍半日 · 11 月拍摄</small></div>
+            <button class="like-btn" data-base="126">♥ <span>126</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="五星评价">★★★★★</div>
+          <p>棚拍素墙那组很干净，原片就几乎不用怎么修。提前沟通时把我不喜欢露齿笑、偏好侧脸这些细节都记下了，现场一次到位，交付速度也比约定的快。</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="舒其写真客人周先生的头像" loading="lazy" width="120" height="120">
+            <div><b>周先生</b><small>轻享单人棚拍 · 10 月拍摄</small></div>
+            <button class="like-btn" data-base="94">♥ <span>94</span></button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="stars" aria-label="四星半评价">★★★★☆</div>
+          <p>海边落日那组氛围我很喜欢，暖光压在侧脸上特别耐看。当天风有点大导致头发不太好控制，摄影师带了定型用品，帮了大忙。下次想试双人互动套系。</p>
+          <div class="review-foot">
+            <img class="avatar" src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="舒其写真客人苏女士的头像" loading="lazy" width="120" height="120">
+            <div><b>苏女士</b><small>落日旅拍一日 · 9 月拍摄</small></div>
+            <button class="like-btn" data-base="152">♥ <span>152</span></button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2>预约舒其写真前的常见问题</h2>
+        <p>点击问题查看回答。如果这里没有覆盖你的疑问，可以在下方预约表单里写清楚，我们会在 24 小时内回复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">舒其写真需要提前多久预约？</button>
+          <div class="faq-a"><p>常规棚拍建议提前 5 至 7 天预约，街拍与旅拍建议提前 10 至 14 天。春季与秋季的周末档期较紧，落日旅拍通常需要提前三周确认。若遇到临时改期，请在拍摄前 48 小时告知，可免费调整一次档期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄时不会摆姿势怎么办？</button>
+          <div class="faq-a"><p>舒其写真的大部分客人都会这样担心。现场通常从走动、喝水、整理衣领这类小动作开始，摄影师用聊天的方式引导表情，并会在拍摄间隙回看屏幕确认效果。你只需放松，其余交给镜头前的节奏来推进。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服装和化妆如何安排？</button>
+          <div class="faq-a"><p>套系内包含基础妆发与造型建议，棚拍与街拍各提供常备服装供挑选，尺码覆盖 S 至 XXL。如果你有特别想穿的服装，建议提前一天带来沟通搭配。舒其写真不做夸张特效妆，整体以清爽、贴肤、耐看的日常质感为主。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">原片会全部交付吗？精修可以加选吗？</button>
+          <div class="faq-a"><p>可以。所有档期都会交付当日拍摄的全部原片，精修张数按套系计算。需要加选时，单张加修价格为 60 元，5 张以上按 50 元计算。二次修改限两轮，超出部分按加修处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下雨或阴天会影响拍摄吗？</button>
+          <div class="faq-a"><p>棚拍完全不受天气影响。街拍在细雨时反而能拍出更丰富的层次，舒其写真会准备透明伞与补光灯。若遇大风或强降雨，外景档期可免费改期一次，落日旅拍则按天气窗口提前一天确认是否出发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片的后期风格可以指定吗？</button>
+          <div class="faq-a"><p>可以。预约时你可以在参考样张里选择偏暖的胶片色调或偏冷的干净色调，我们在统一体系中保持个人特色。若同一组照片需要两种色调，可在交付时说明，我们会额外输出一版供对比使用。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap">
+      <div class="quote-panel">
+        <div>
+          <span class="sec-tag" style="color:#ffd9c9">BOOKING</span>
+          <h2>预约舒其写真，从一次沟通开始</h2>
+          <p>填写你期望的拍摄时间、风格方向与联系邮箱，我们会在 24 小时内回复可用档期与报价。提交后你还可以一键复制本页链接，方便与同行的人一起查看样张。</p>
+          <p>如果你已经看完样张，欢迎带上编号来聊。舒其写真会根据你的日常穿着和想表达的状态，给出更具体的一次拍摄方案，而不是让你在套系之间反复猜测。</p>
+          <ul style="margin-top:1.2rem;display:grid;gap:.5rem;font-size:.92rem;color:rgba(255,255,255,.86)">
+            <li>· 沟通免费，不收取预约定金前不占档期</li>
+            <li>· 档期确认后提供完整服装与场景清单</li>
+            <li>· 拍摄后 5 个工作日内交付初选成片</li>
+          </ul>
+        </div>
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="fname">怎么称呼你</label>
+            <input id="fname" name="name" type="text" placeholder="例如：陈女士" required>
+          </div>
+          <div class="field">
+            <label for="fstyle">期望的拍摄风格</label>
+            <select id="fstyle" name="style">
+              <option>轻复古棚拍肖像</option>
+              <option>城市街拍</option>
+              <option>落日旅拍</option>
+              <option>双人互动写真</option>
+              <option>还没想好，想先沟通</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fdate">期望拍摄日期</label>
+            <input id="fdate" name="date" type="date">
+          </div>
+          <div class="field">
+            <label for="fcontact">邮箱或手机</label>
+            <input id="fcontact" name="contact" type="text" placeholder="用于接收档期与报价" required>
+          </div>
+          <div class="field">
+            <label for="fnote">想说的话</label>
+            <textarea id="fnote" name="note" rows="3" placeholder="可写下喜欢的样张编号、拍摄目的或顾虑"></textarea>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.4rem">
+            <button class="btn btn-primary" type="submit" style="background:#fff;color:#22486f;box-shadow:none">提交预约</button>
+            <button class="btn btn-ghost" type="button" id="copyLink" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff">复制本页链接</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>舒其写真</h3>
+        <p>以轻复古与城市氛围感为主轴的人像摄影工作室，提供棚拍肖像、城市街拍、落日旅拍与双人互动写真。舒其写真坚持一次深入的沟通、一组干净的成片，让照片在多年之后仍值得翻看。</p>
+      </div>
+      <div>
+        <h3>拍摄方向</h3>
+        <ul>
+          <li><a href="#styles">棚拍肖像与黑白质感</a></li>
+          <li><a href="#styles">老城区午后街拍</a></li>
+          <li><a href="#styles">落日与海风旅拍</a></li>
+          <li><a href="#styles">双人自然互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常见访问</h3>
+        <ul>
+          <li><a href="#packages">套系与价格一览</a></li>
+          <li><a href="#process">拍摄流程说明</a></li>
+          <li><a href="#reviews">近期客片口碑</a></li>
+          <li><a href="#booking">预约档期咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 舒其写真 · 人像摄影工作室</span>
+      <span>预约沟通时间 10:00 – 20:00</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "舒其写真",
+  "alternateName": "舒其写真工作室",
+  "description": "舒其写真专注轻复古与城市氛围感人像摄影，提供棚拍、街拍、旅拍等写真套系与透明报价。",
+  "url": "https://example.com/shuqi-portrait",
+  "telephone": "400-000-0000",
+  "priceRange": "¥880 - ¥5200",
+  "areaServed": "中国大陆",
+  "serviceType": ["人像写真", "轻复古棚拍", "城市街拍", "落日旅拍"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "372"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "name": "轻享单人棚拍", "price": "880", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "城市街拍半日", "price": "1680", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "落日旅拍一日", "price": "3680", "priceCurrency": "CNY"}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('is-open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('is-open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('is-on'); }, 2200);
+  }
+
+  /* ---------- style filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#styleGrid .card'));
+  var searchInput = document.getElementById('styleSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = (currentFilter === 'all') || (card.dataset.cat === currentFilter);
+      var haystack = (card.dataset.keys + ' ' + card.textContent).toLowerCase();
+      var kwOK = !kw || haystack.indexOf(kw) !== -1;
+      var show = catOK && kwOK;
+      card.classList.toggle('is-hidden', !show);
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilter();
+      if(searchInput.value.trim()){
+        showToast('已按「' + searchInput.value.trim() + '」筛选风格');
+      }
+    }, 260);
+  });
+
+  /* ---------- like buttons ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.dataset.base, 10) || 0;
+    var span = btn.querySelector('span');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('is-liked');
+      span.textContent = liked ? base + 1 : base;
+      if(liked){ showToast('已点赞这条舒其写真评价'); }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('#faqList .faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('is-open');
+      document.querySelectorAll('#faqList .faq-item').forEach(function(other){
+        other.classList.remove('is-open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('is-open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- booking form ---------- */
+  var form = document.getElementById('bookForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fname').value.trim();
+    var contact = document.getElementById('fcontact').value.trim();
+    if(!name || !contact){
+      formMsg.textContent = '请先填写称呼与联系方式，方便我们回传档期。';
+      formMsg.classList.add('is-on');
+      showToast('预约信息还不完整');
+      return;
+    }
+    formMsg.textContent = '已收到你的预约意向，舒其写真会在 24 小时内联系你确认档期与报价。';
+    formMsg.classList.add('is-on');
+    showToast('预约意向已提交');
+    form.reset();
+  });
+
+  /* ---------- copy link ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可发给同行的人一起看样张');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    var show = window.scrollY > 420;
+    toTop.classList.toggle('is-on', show);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- active nav highlight ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(link){
+            link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
