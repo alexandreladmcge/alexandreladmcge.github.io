@@ -1,0 +1,1017 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51成品_成品家具批发_成品住宅精装交付</title>
+<meta name="description" content="51成品是专注家具与精装住宅的成品交付平台，提供整屋成品家具批发、精装样板间、软装方案与全国直发服务，让好产品真正落地成家。">
+<meta name="keywords" content="51成品,成品家具批发,成品住宅精装,整屋成品交付">
+<link rel="canonical" href="https://www.51chengpin.example/">
+<meta property="og:title" content="51成品_成品家具批发_成品住宅精装交付">
+<meta property="og:description" content="51成品以成品交付为核心，连接工厂、样板间与城市门店，提供家具成品批发、精装住宅配套与软装落地服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51成品",
+  "url": "https://www.51chengpin.example/",
+  "description": "51成品是专注家具成品与精装住宅交付的品牌，提供整屋成品家具批发、样板间体验与城市落地服务。",
+  "foundingDate": "2016-05-01",
+  "areaServed": "中国",
+  "slogan": "好产品，直接落地成家",
+  "sameAs": ["https://www.51chengpin.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-dark:#154b3f;
+  --brand-2:#e8a04a;
+  --brand-2-soft:#fbe9d2;
+  --ink:#1b2b2a;
+  --ink-2:#43585a;
+  --line:#d9e2e0;
+  --bg:#f5f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(23,58,52,.10);
+  --shadow-sm:0 4px 14px rgba(23,58,52,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+
+/* 顶部提示条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand));
+  color:#e6f3ee;
+  font-size:.82rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:.55rem;padding-bottom:.55rem;flex-wrap:wrap}
+.topbar strong{color:#fff}
+
+/* 头部导航 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.7rem;padding-bottom:.7rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;letter-spacing:.02em;color:var(--brand-dark)}
+.logo .mark{
+  width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(145deg,var(--brand),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.66rem;font-weight:600;color:var(--ink-2);letter-spacing:.16em}
+.menu{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.menu a{
+  display:block;padding:.5rem .8rem;border-radius:10px;font-size:.94rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.menu a:hover{background:#e7f2ee;color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.62rem 1.15rem;border-radius:999px;font-weight:700;font-size:.92rem;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,92,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover{border-color:var(--brand);background:#eff7f4}
+.btn-amber{background:var(--brand-2);color:#3a2405}
+.btn-amber:hover{background:#f2b464;transform:translateY(-2px)}
+.burger{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-dark);position:relative}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--brand-dark);transition:transform .2s}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+
+/* 主视觉 */
+.hero{position:relative;overflow:hidden;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem)}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(900px 460px at 88% -8%,rgba(232,160,74,.22),transparent 62%),
+    radial-gradient(760px 420px at 4% 12%,rgba(31,111,92,.18),transparent 60%),
+    linear-gradient(180deg,#f7fbf9,#f2f8f5);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.35rem .85rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);font-size:.8rem;font-weight:700;color:var(--brand-dark);
+  box-shadow:var(--shadow-sm);margin-bottom:1rem;
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--brand-2);display:inline-block}
+h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;background:var(--brand-2-soft);z-index:-1;border-radius:4px}
+.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:46ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.8rem}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;border-top:1px dashed var(--line);padding-top:1.2rem}
+.stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand-dark);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow);border:1px solid rgba(255,255,255,.7);aspect-ratio:4/3;object-fit:cover}
+.float-card{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;padding:.75rem .95rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);display:flex;gap:.7rem;align-items:center;max-width:76%;
+}
+.float-card .dot{width:36px;height:36px;border-radius:10px;background:var(--brand-2-soft);display:grid;place-items:center;font-weight:800;color:#8a5a12}
+.float-card p{margin:0;font-size:.78rem;color:var(--ink-2);line-height:1.4}
+.float-card strong{display:block;font-size:.92rem;color:var(--ink)}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.sec-head{max-width:62ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.18em;color:var(--brand);text-transform:uppercase}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);line-height:1.3;margin:.45rem 0 .7rem;letter-spacing:-.01em}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+.sec-head p{margin:0;color:var(--ink-2)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcded4}
+.card p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+.card .num{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:#e7f2ee;color:var(--brand-dark);margin-bottom:.85rem;font-size:.95rem;
+}
+.tag-row{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1.5px solid var(--line);background:#fff;
+  font-size:.86rem;font-weight:700;color:var(--ink-2);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,92,.24)}
+.empty-note{display:none;padding:1.1rem 1.2rem;border-radius:12px;background:#fff5e4;border:1px dashed var(--brand-2);color:#7a5412;font-size:.92rem}
+.empty-note.show{display:block}
+
+/* 产品卡 */
+.pcard{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s}
+.pcard:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.pcard .thumb{position:relative;overflow:hidden}
+.pcard img{aspect-ratio:16/11;object-fit:cover;transition:transform .45s}
+.pcard:hover img{transform:scale(1.06)}
+.pcard .flag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(21,75,63,.9);color:#fff;font-size:.72rem;
+  font-weight:700;padding:.26rem .62rem;border-radius:999px;letter-spacing:.03em;
+}
+.pcard .body{padding:1rem 1.1rem 1.15rem}
+.pcard h3{font-size:1rem;margin-bottom:.3rem}
+.pcard .meta{font-size:.82rem;color:var(--ink-2);margin:0 0 .7rem}
+.price{font-weight:800;color:var(--brand-dark);font-size:1rem}
+.price small{font-weight:600;color:var(--ink-2);font-size:.76rem}
+.pcard .foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.like{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.42rem .8rem;border-radius:999px;
+  background:#f2f7f5;font-size:.84rem;font-weight:700;color:var(--ink-2);transition:all .2s;
+}
+.like:hover{background:#e2efe9;color:var(--brand-dark)}
+.like[aria-pressed="true"]{background:var(--brand-2-soft);color:#8a5a12}
+.like[aria-pressed="true"] .heart{color:#d2691e}
+.fav{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#f2f7f5;font-size:1rem;transition:all .2s}
+.fav:hover{background:#e2efe9}
+.fav[aria-pressed="true"]{background:var(--brand);color:#fff}
+
+/* 图文交错 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.checklist{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem}
+.checklist li{position:relative;padding-left:2rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;width:1.35rem;height:1.35rem;border-radius:50%;
+  background:#e7f2ee;color:var(--brand-dark);font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* 数字条 */
+.band{background:linear-gradient(120deg,var(--brand-dark),var(--brand));color:#eaf4f0;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);box-shadow:var(--shadow)}
+.band .grid{gap:1.2rem}
+.band h2{color:#fff}
+.band p{color:#c7e3da}
+.band b{display:block;font-size:clamp(1.5rem,3.4vw,2.2rem);color:#fff;line-height:1.15}
+.band span{font-size:.84rem;color:#bfded4}
+
+/* 评测/文章 */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;box-shadow:var(--shadow-sm);transition:box-shadow .22s,transform .22s}
+.article-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.article-card .kicker{font-size:.75rem;font-weight:800;letter-spacing:.12em;color:var(--brand)}
+.article-card h3{margin:.35rem 0 .4rem;font-size:1.02rem}
+.article-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-card .row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.9rem;padding-top:.75rem;border-top:1px dashed var(--line);font-size:.8rem;color:var(--ink-2)}
+.link-btn{font-weight:800;color:var(--brand);background:none;font-size:.84rem}
+.link-btn:hover{text-decoration:underline}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;
+  box-shadow:var(--shadow-sm);transition:border-color .2s;
+}
+details[open]{border-color:#b7dbd0}
+summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--brand);font-weight:700;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.92rem}
+
+/* 搜索 */
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-box input{
+  flex:1 1 240px;padding:.7rem 1rem;border-radius:12px;border:1.5px solid var(--line);font-size:.94rem;
+  background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,92,.12);outline:none}
+
+/* 页脚 */
+footer{background:#12302b;color:#cfe4dd;padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:1rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer a{color:#cfe4dd;font-size:.9rem;display:inline-block;padding:.18rem 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(1.4rem,3vw,2.4rem)}
+.foot-grid p{font-size:.9rem;color:#a9c9bf;margin:.5rem 0 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9dbfb5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* 浮动工具 */
+.tools{position:fixed;right:clamp(.8rem,2vw,1.6rem);bottom:clamp(.9rem,2.4vw,1.6rem);z-index:60;display:flex;flex-direction:column;gap:.6rem;align-items:flex-end}
+.tool{
+  width:46px;height:46px;border-radius:14px;background:#fff;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1rem;color:var(--brand-dark);
+  transition:transform .2s,background .2s;
+}
+.tool:hover{transform:translateY(-3px);background:#eaf4f0}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s,transform .2s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast / Modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12302b;color:#eaf4f0;padding:.75rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .28s;z-index:99;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,38,34,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;z-index:100;opacity:0;pointer-events:none;transition:opacity .25s;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:20px;max-width:560px;width:100%;padding:clamp(1.3rem,4vw,2rem);
+  box-shadow:0 24px 60px rgba(12,40,34,.28);transform:translateY(14px);transition:transform .28s;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{font-size:1.2rem;margin-bottom:.5rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0}
+.modal .close{position:absolute;top:calc(50% - min(43vh,400px) - 46px);right:calc(50% - min(280px,44vw) - 8px);display:none}
+.field{margin-top:.9rem}
+.field label{display:block;font-size:.85rem;font-weight:700;margin-bottom:.35rem}
+.field input,.field textarea,.field select{
+  width:100%;padding:.65rem .85rem;border-radius:11px;border:1.5px solid var(--line);font-size:.92rem;font-family:inherit;color:var(--ink);
+}
+.field textarea{min-height:92px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-media img{aspect-ratio:16/10}
+  .float-card{max-width:88%}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem clamp(1rem,3vw,2rem) 1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .menu.open{display:flex}
+  .menu a{padding:.75rem .6rem;border-bottom:1px solid #eef4f2}
+  .nav-actions .btn-ghost{display:none}
+  .g3,.g2{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .stats{grid-template-columns:1fr;gap:.7rem}
+  .stats .item{display:flex;align-items:baseline;gap:.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .tools{right:.7rem;bottom:.9rem}
+}
+@media (max-width:480px){
+  .g4{grid-template-columns:1fr}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>51成品</strong> · 全国 26 城同日直发，成品家具与精装住宅一站式交付</span>
+    <span>服务时间 09:00–21:00</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="51成品首页">
+      <span class="mark" aria-hidden="true">51</span>
+      <span>51成品<small>CHENGPIN · 成品交付</small></span>
+    </a>
+
+    <nav aria-label="主导航">
+      <ul class="menu" id="menu">
+        <li><a href="#advantages">成品优势</a></li>
+        <li><a href="#products">成品选品</a></li>
+        <li><a href="#process">交付流程</a></li>
+        <li><a href="#cases">落地案例</a></li>
+        <li><a href="#insight">成品观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#cases">预约看样</a>
+      <button class="btn btn-primary" id="openConsult">免费获取方案</button>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>成品交付 · 所见即所得</span>
+        <h1>51成品，把<em>成品家具</em>与<em>精装住宅</em>一次交付到城市</h1>
+        <p class="lead">我们不做冗长的定制周期，而是把经过工厂验证、样板间实测、供应链反复打磨的成品组合，直接送到交付现场。51成品服务整装公司、公寓运营方、家居经销商与家庭用户，让每一件产品从下单到落地都在可控的时间里完成。</p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" id="openConsult2">领取成品选型清单</button>
+          <a class="btn btn-amber" href="#products">浏览成品选品</a>
+        </div>
+        <div class="stats">
+          <div class="item"><b>2,400+</b><span>在售成品 SKU</span></div>
+          <div class="item"><b>26 城</b><span>直发与落地安装</span></div>
+          <div class="item"><b>72 小时</b><span>样板间方案出图</span></div>
+        </div>
+      </div>
+      <figure class="hero-media" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=70" alt="51成品精装住宅客厅，成品布艺沙发与成品木饰面电视柜组合展示" loading="eager" width="1200" height="900">
+        <figcaption class="float-card">
+          <span class="dot" aria-hidden="true">72</span>
+          <p><strong>成品整屋包 72 小时出图</strong>方案确认即排产，无需等待</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 成品优势 -->
+  <section id="advantages" aria-labelledby="adv-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why 51成品</span>
+        <h2 id="adv-title">为什么成品路线正在成为交付主流</h2>
+        <p>成品家具与精装住宅配套的核心价值，在于把不确定性提前到工厂端解决。51成品用标准化的选品库、可复用的组合模块与稳定的落地服务，取代漫长的现场调整。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>周期确定，不拖工期</h3>
+          <p>成品库存深度由工厂与区域仓共同承担，常见整屋组合 7 个工作日内可发货，公寓与样板间项目按批次排产，交付节点可提前锁定。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>尺寸标准，安装省心</h3>
+          <p>成品家具的尺寸经过电梯、楼道与实际户型反复验证，现场只需对位安装，减少二次切割与补件，精装交付一次成型。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>组合可复制，风格稳定</h3>
+          <p>以整套成品样板间为单元输出方案，客厅、餐区、卧室、书房四区联动，批量复制时风格不会走样，采买与验收都有依据。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">04</div>
+          <h3>价格透明，便于对账</h3>
+          <p>成品 SKU 明码标价，整屋套餐给出单项明细，方便工程方与业主逐项核对，也便于后续补单与替换。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">05</div>
+          <h3>批次一致，返修率低</h3>
+          <p>同批次成品共用同一批面料、五金与封边工艺，批次间色差与纹理差异可控，长租公寓更换家具时更易统一。</p>
+        </article>
+        <article class="card">
+          <div class="num" aria-hidden="true">06</div>
+          <h3>样品即成品，验收有据</h3>
+          <p>样板间展示的每一件家具都可以在售 SKU 中找到对应编码，业主在展厅看到的就是到货的样子，减少预期偏差。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成品选品 -->
+  <section id="products" aria-labelledby="prod-title" style="background:linear-gradient(180deg,#f5f9f7,#edf5f2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Finished Goods</span>
+        <h2 id="prod-title">51成品选品库：按空间与场景挑选</h2>
+        <p>支持关键词搜索与标签筛选。输入空间名称、材质或风格即可快速定位合适的成品组合，结果实时更新。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="search" class="sr-only" style="position:absolute;left:-9999px">搜索成品</label>
+        <input id="search" type="search" placeholder="搜索：沙发、餐边柜、木饰面、公寓、样板间…" aria-label="搜索成品选品">
+        <button class="btn btn-ghost" id="clearSearch" type="button">清空</button>
+      </div>
+
+      <div class="tag-row" role="group" aria-label="成品标签筛选">
+        <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="客厅" aria-pressed="false">客厅</button>
+        <button class="chip" data-tag="餐区" aria-pressed="false">餐区</button>
+        <button class="chip" data-tag="卧室" aria-pressed="false">卧室</button>
+        <button class="chip" data-tag="公寓" aria-pressed="false">公寓</button>
+        <button class="chip" data-tag="样板间" aria-pressed="false">样板间</button>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的成品，请换一个关键词，或点击"清空"查看全部选品。</p>
+
+      <div class="grid g4" id="productGrid">
+
+        <article class="pcard" data-tags="客厅 样板间" data-key="成品布艺长沙发 客厅 样板间 模块沙发">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=70" alt="51成品模块布艺长沙发，用于精装样板间客厅的成品软装组合" loading="lazy" width="800" height="550">
+            <span class="flag">热销</span>
+          </div>
+          <div class="body">
+            <h3>模块布艺长沙发</h3>
+            <p class="meta">客厅 · 可拆洗 · 三色可选</p>
+            <div class="price">¥4,860 <small>起 / 组</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="128"><span class="heart" aria-hidden="true">♥</span><span class="cnt">128</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏模块布艺长沙发">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="餐区 公寓" data-key="成品橡木餐桌 餐区 公寓 岩板台面">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=800&q=70" alt="51成品橡木餐桌与四椅组合，适合公寓餐区的成品家具配套" loading="lazy" width="800" height="550">
+            <span class="flag">公寓常用</span>
+          </div>
+          <div class="body">
+            <h3>橡木餐桌四椅组</h3>
+            <p class="meta">餐区 · 1.6 米 · 圆角防撞</p>
+            <div class="price">¥3,180 <small>起 / 套</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="86"><span class="heart" aria-hidden="true">♥</span><span class="cnt">86</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏橡木餐桌四椅组">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="卧室 样板间" data-key="成品实木床 卧室 样板间 软包床屏">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=70" alt="51成品卧室实木床与软包床屏，精装样板间主卧成品配置" loading="lazy" width="800" height="550">
+            <span class="flag">样板间款</span>
+          </div>
+          <div class="body">
+            <h3>软包床屏实木床</h3>
+            <p class="meta">卧室 · 1.8 米 · 床下储物</p>
+            <div class="price">¥3,960 <small>起 / 张</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="154"><span class="heart" aria-hidden="true">♥</span><span class="cnt">154</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏软包床屏实木床">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="客厅 公寓" data-key="成品木饰面电视柜 客厅 公寓 收纳">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=70" alt="51成品木饰面电视柜与成品收纳柜，公寓客厅整体墙面组合" loading="lazy" width="800" height="550">
+            <span class="flag">组合可扩</span>
+          </div>
+          <div class="body">
+            <h3>木饰面电视柜组合</h3>
+            <p class="meta">客厅 · 2.4 米 · 隐藏走线</p>
+            <div class="price">¥2,640 <small>起 / 组</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="73"><span class="heart" aria-hidden="true">♥</span><span class="cnt">73</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏木饰面电视柜组合">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="餐区 样板间" data-key="成品餐边柜 餐区 样板间 岩板台面">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=70" alt="51成品餐边柜与岩板台面，样板间餐厅成品配套" loading="lazy" width="800" height="550">
+            <span class="flag">新品</span>
+          </div>
+          <div class="body">
+            <h3>餐边柜（岩板台面）</h3>
+            <p class="meta">餐区 · 1.5 米 · 灯带层板</p>
+            <div class="price">¥2,280 <small>起 / 组</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="59"><span class="heart" aria-hidden="true">♥</span><span class="cnt">59</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏餐边柜岩板台面">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="卧室 公寓" data-key="成品衣柜 卧室 公寓 成品收纳">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=70" alt="51成品卧室成品衣柜，适合公寓卧室的整组收纳方案" loading="lazy" width="800" height="550">
+            <span class="flag">整组交付</span>
+          </div>
+          <div class="body">
+            <h3>成品通顶衣柜</h3>
+            <p class="meta">卧室 · 2.2 米 · 分区收纳</p>
+            <div class="price">¥4,120 <small>起 / 组</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="97"><span class="heart" aria-hidden="true">♥</span><span class="cnt">97</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏成品通顶衣柜">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="客厅 样板间" data-key="成品休闲单椅 客厅 样板间 软装">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="51成品客厅休闲单椅，样板间软装成品点缀家具" loading="lazy" width="800" height="550">
+            <span class="flag">软装点缀</span>
+          </div>
+          <div class="body">
+            <h3>休闲单椅</h3>
+            <p class="meta">客厅 · 高回弹坐垫 · 三色</p>
+            <div class="price">¥1,180 <small>起 / 张</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="112"><span class="heart" aria-hidden="true">♥</span><span class="cnt">112</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏休闲单椅">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pcard" data-tags="公寓 餐区" data-key="成品吧台桌椅 公寓 餐区 小户型">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="51成品公寓吧台桌椅组合，小户型餐区成品家具配置" loading="lazy" width="800" height="550">
+            <span class="flag">小户型</span>
+          </div>
+          <div class="body">
+            <h3>吧台桌椅组合</h3>
+            <p class="meta">公寓 · 1.2 米 · 紧凑布局</p>
+            <div class="price">¥1,760 <small>起 / 套</small></div>
+            <div class="foot">
+              <button class="like" aria-pressed="false" data-base="64"><span class="heart" aria-hidden="true">♥</span><span class="cnt">64</span></button>
+              <button class="fav" aria-pressed="false" aria-label="收藏吧台桌椅组合">☆</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 交付流程 -->
+  <section id="process" aria-labelledby="proc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Delivery Process</span>
+        <h2 id="proc-title">从选样到落地，51成品的五步交付</h2>
+        <p>把复杂的现场变量前移，是成品住宅精装能够按节点交付的关键。以下五步适用于单户整屋、样板间与公寓批次项目。</p>
+      </div>
+
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=70" alt="51成品交付团队在现场摆放成品家具，完成精装住宅软装落地" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <h3>标准化节点，减少反复沟通</h3>
+          <p style="color:var(--ink-2)">每个项目在开工前都会确认一份成品清单，明确家具型号、面料批次、交付批次与安装方式。清单一旦确认，后续排产、物流与验收都围绕它执行，避免中途改变方案带来的连锁延误。</p>
+          <ul class="checklist">
+            <li><strong>需求测绘：</strong>提供户型图或现场复核，标注门洞、电梯与搬运路径尺寸。</li>
+            <li><strong>样板选型：</strong>从成品库中匹配空间组合，输出带编号的清单与效果示意。</li>
+            <li><strong>排产备货：</strong>常见成品现货直发，特殊批次按项目节点排产。</li>
+            <li><strong>物流落地：</strong>26 城直发，含上楼搬运与现场对位安装指导。</li>
+            <li><strong>验收复盘：</strong>逐项核对清单与实物，留存照片，形成可复用项目档案。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数字条 -->
+  <section aria-label="51成品数据表现" style="padding-top:0">
+    <div class="wrap">
+      <div class="band">
+        <div class="grid g4">
+          <div><b>98.2%</b><span>成品清单一致率</span></div>
+          <div><b>26</b><span>直发与安装城市</span></div>
+          <div><b>1,800+</b><span>已交付整屋项目</span></div>
+          <div><b>48h</b><span>常规订单发货时效</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 落地案例 -->
+  <section id="cases" aria-labelledby="case-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases</span>
+        <h2 id="case-title">51成品的落地场景</h2>
+        <p>不同空间对成品的尺度、耐用与风格要求差异明显。以下三类场景是 51成品目前常见的交付组合。</p>
+      </div>
+
+      <div class="grid g3">
+        <article class="card">
+          <h3>城市公寓批次交付</h3>
+          <p>面向长租公寓与人才公寓，以耐用面料、易清洁台面与紧凑尺寸为主。同批次家具统一型号，便于后续单件更换与库存补货，降低长期运营成本。</p>
+        </article>
+        <article class="card">
+          <h3>精装样板间配套</h3>
+          <p>以整屋成品组合呈现完整生活方式，四区联动配置，灯光、地毯与软装同步考虑。样板间内每件产品都可追溯至售 SKU，客户看完即可下单。</p>
+        </article>
+        <article class="card">
+          <h3>社区门店与展厅</h3>
+          <p>为家居经销商提供成品换样支持与新品组合推荐。清晰的 SKU 编码与标价体系，让门店导购可以按组合方案直接成交，不需要反复确认尺寸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成品观察 -->
+  <section id="insight" aria-labelledby="ins-title" style="background:#edf5f2">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Insight</span>
+        <h2 id="ins-title">成品观察：关于成品家具与精装交付的几条判断</h2>
+        <p>来自 51成品项目团队的一线记录，围绕成品选品、交付节奏与空间匹配展开。</p>
+      </div>
+
+      <div class="grid g3" id="insightGrid">
+        <article class="article-card" data-key="成品家具 周期 交付 公寓">
+          <span class="kicker">交付节奏</span>
+          <h3>成品周期，究竟省在哪一段</h3>
+          <p>很多项目以为成品只是减少等待，其实真正的收益来自决策前置：尺寸、面料、配色在选样阶段一次确认，现场只做对位，返工概率随之下降。</p>
+          <div class="row">
+            <span>2026-11-18</span>
+            <button class="link-btn" data-copy="51成品 · 成品家具交付周期解析">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card" data-key="精装住宅 样板间 软装 成品">
+          <span class="kicker">空间配置</span>
+          <h3>样板间为什么更适合用成品组合</h3>
+          <p>样板间的目标是让客户看到完整生活场景。成品的组合模块可以快速调整比例与数量，在有限的展示面积里呈现更完整的客厅、餐区与卧室动线。</p>
+          <div class="row">
+            <span>2026-11-09</span>
+            <button class="link-btn" data-copy="51成品 · 样板间成品组合方法">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card" data-key="公寓 家具 批次 库存 更换">
+          <span class="kicker">运营视角</span>
+          <h3>公寓运营更看重成品的可替换性</h3>
+          <p>长租公寓的家具会有损耗，能被单独更换、连续补货的产品比一次性搭配更实用。批次一致性让替换后的家具与原有组合不显突兀。</p>
+          <div class="row">
+            <span>2026-10-27</span>
+            <button class="link-btn" data-copy="51成品 · 公寓成品家具可替换性观察">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于 51成品，你可能想了解的</h2>
+        <p>点击问题展开答案，我们会持续补充来自项目一线的常见疑问。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>51成品的"成品"具体指什么？</summary>
+          <p>指已经完成设计、打样与工厂验证，并作为标准 SKU 销售的家具与配套产品。选择成品意味着到货即为最终形态，不需要现场再加工，尺寸、面料与结构在展厅阶段就可以确认。</p>
+        </details>
+        <details>
+          <summary>整屋成品家具和精装住宅如何配合？</summary>
+          <p>51成品在精装硬装完成前即可确定家具清单与进场顺序，按空间分批送达，减少现场堆放。硬装验收后，成品按区域安装到位，形成完整的交付状态。</p>
+        </details>
+        <details>
+          <summary>非标准户型可以用成品吗？</summary>
+          <p>可以。成品库中有多种长度与高度的模块，可组合适配大多数常见开间与进深。对于明显的异形空间，我们会先做尺寸复核，再在可选模块中给出组合建议。</p>
+        </details>
+        <details>
+          <summary>成品家具的售后与补件如何保障？</summary>
+          <p>常规面料与五金在售期内保持批次供应，补件按 SKU 编码下单。交付时随附清单与验收记录，后续更换单件可对照编码快速匹配。</p>
+        </details>
+        <details>
+          <summary>能否先看样板间再决定？</summary>
+          <p>可以。我们在重点城市设有成品样板间，展示客厅、餐区、卧室的标准组合。也可以先在线上选品库筛选，再预约到店看样或到场测量。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title" style="padding-top:0">
+    <div class="wrap">
+      <div class="band" style="text-align:center">
+        <h2 id="cta-title">把下一批成品交付，交给更确定的流程</h2>
+        <p style="max-width:52ch;margin:0 auto 1.3rem">告诉我们你的户型、项目批次或门店需求，51成品会提供一份可执行的成品清单与交付排期建议。</p>
+        <button class="btn btn-amber" id="openConsult3">免费获取成品方案</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>51成品</h4>
+        <p>专注成品家具与精装住宅配套交付。从选样、排产到落地安装，让好产品直接成家。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#advantages">成品优势</a><br>
+        <a href="#products">成品选品</a><br>
+        <a href="#process">交付流程</a><br>
+        <a href="#cases">落地案例</a>
+      </div>
+      <div>
+        <h4>服务对象</h4>
+        <a href="#cases">整装公司</a><br>
+        <a href="#cases">公寓运营方</a><br>
+        <a href="#cases">家居经销商</a><br>
+        <a href="#cases">家庭用户</a>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <p style="color:#cfe4dd">服务时间：09:00–21:00<br>覆盖城市：26 城直发与落地<br>咨询请点击页面右上角入口</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 51成品 · 成品家具批发与精装住宅成品交付</span>
+      <span>让成品成为交付里最确定的一环</span>
+    </div>
+  </div>
+</footer>
+
+<div class="tools">
+  <button class="tool" id="copyPage" title="复制当前页面链接" aria-label="复制当前页面链接">⧉</button>
+  <button class="tool" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="consultModal" role="dialog" aria-modal="true" aria-labelledby="consultTitle">
+  <div class="modal">
+    <h3 id="consultTitle">获取 51成品方案</h3>
+    <p>填写下面的信息，我们会以成品清单与排期建议的形式回复，通常 1 个工作日内联系。</p>
+    <form id="consultForm" novalidate>
+      <div class="field">
+        <label for="cname">称呼</label>
+        <input id="cname" name="cname" type="text" placeholder="如：王先生 / 李经理" required>
+      </div>
+      <div class="field">
+        <label for="ctype">需求类型</label>
+        <select id="ctype" name="ctype">
+          <option>整屋成品家具</option>
+          <option>精装样板间配套</option>
+          <option>公寓批次采购</option>
+          <option>门店换样与经销咨询</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cnote">空间与城市（可选）</label>
+        <textarea id="cnote" name="cnote" placeholder="例如：89㎡ 两居，客厅 + 主卧，城市：杭州"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="closeConsult">先逛逛</button>
+        <button type="submit" class="btn btn-primary">提交需求</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var menu = document.getElementById('menu');
+  burger.addEventListener('click', function () {
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 选品搜索 + 标签筛选 ---------- */
+  var search = document.getElementById('search');
+  var clearBtn = document.getElementById('clearSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#productGrid .pcard'));
+  var emptyNote = document.getElementById('emptyNote');
+  var activeTag = '全部';
+
+  function applyFilter() {
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function (card) {
+      var tags = card.getAttribute('data-tags') || '';
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var tagOk = (activeTag === '全部') || tags.indexOf(activeTag) !== -1;
+      var keyOk = (!q) || key.indexOf(q) !== -1 || tags.indexOf(q) !== -1;
+      var ok = tagOk && keyOk;
+      card.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  search && search.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', function () {
+    search.value = '';
+    applyFilter();
+    search.focus();
+  });
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.setAttribute('aria-pressed', 'false'); });
+      chip.setAttribute('aria-pressed', 'true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.like'), function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var cnt = btn.querySelector('.cnt');
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      if (pressed) {
+        btn.setAttribute('aria-pressed', 'false');
+        cnt.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed', 'true');
+        cnt.textContent = base + 1;
+      }
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav'), function (btn) {
+    btn.addEventListener('click', function () {
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆' : '★';
+      showToast(pressed ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyPage = document.getElementById('copyPage');
+  function copyText(text, okMsg) {
+    var done = function () { showToast(okMsg || '链接已复制到剪贴板'); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallback(text, done); });
+    } else {
+      fallback(text, done);
+    }
+  }
+  function fallback(text, done) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    done();
+  }
+  copyPage.addEventListener('click', function () {
+    copyText(window.location.href, '当前页面链接已复制');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.link-btn'), function (btn) {
+    btn.addEventListener('click', function () {
+      copyText(window.location.href + '#insight', '文章链接已复制：' + (btn.getAttribute('data-copy') || ''));
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 咨询弹窗 ---------- */
+  var modal = document.getElementById('consultModal');
+  var form = document.getElementById('consultForm');
+  var lastFocus = null;
+  function openModal() {
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    var first = document.getElementById('cname');
+    if (first) setTimeout(function () { first.focus(); }, 180);
+  }
+  function closeModal() {
+    modal.classList.remove('show');
+    if (lastFocus) lastFocus.focus();
+  }
+  ['openConsult', 'openConsult2', 'openConsult3'].forEach(function (id) {
+    var el = document.getElementById(id);
+    el && el.addEventListener('click', openModal);
+  });
+  document.getElementById('closeConsult').addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) {
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    if (!name) {
+      showToast('请先填写称呼');
+      document.getElementById('cname').focus();
+      return;
+    }
+    closeModal();
+    form.reset();
+    showToast('需求已提交，51成品将尽快与您联系');
+  });
+
+  /* ---------- 观察卡片：点赞式收藏反馈（轻交互） ---------- */
+  Array.prototype.forEach.call(document.querySelectorAll('.article-card'), function (card) {
+    card.addEventListener('mouseenter', function () {
+      card.style.borderColor = '#b7dbd0';
+    });
+    card.addEventListener('mouseleave', function () {
+      card.style.borderColor = '';
+    });
+  });
+})();
+</script>
+</body>
+</html>
